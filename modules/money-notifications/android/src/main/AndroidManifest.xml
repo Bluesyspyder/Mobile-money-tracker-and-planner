@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- Android only delivers notifications to this service after the user grants "Notification access". -->
+    <service
+      android:name="expo.modules.moneynotifications.MoneyNotificationListener"
+      android:exported="true"
+      android:label="Money Manager payment detection"
+      android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService" />
+      </intent-filter>
+    </service>
+  </application>
+</manifest>
